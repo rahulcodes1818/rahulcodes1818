@@ -21,14 +21,14 @@ I'm an MCA student and aspiring Software Development Engineer focused on buildin
 ## 🚀 Featured Projects
 
 ### [TripShare India](https://github.com/RahulKumar-devhub/tripshare-india)
-A full-stack carpooling web application for India with ride publishing and search, seat booking, real-time chat, ratings, secure payments and an admin panel. Built with Node.js, Express, MongoDB, Socket.IO and Razorpay, with JWT authentication, OTP verification and KYC checks.
+A full-stack web application to discover events across India, book tickets, find travel companions and split trip expenses with a group. Built with Node.js, Express and MongoDB (Mongoose), with JWT authentication, bcrypt password hashing, Multer file uploads, an admin dashboard and an expense-splitting module.
 
 ### [Advance Banking System](https://github.com/RahulKumar-devhub/MCA-5A/blob/main/TechnicalTraining.cpp)
 A console-based banking system in C++ built around OOP design — account management with PIN login, deposits and withdrawals, transaction history and mini-statements, rule-based fraud detection for suspicious transactions, and file-based data persistence.
 
 ### DSA Practice
-- [-CPP-DSA](https://github.com/RahulKumar-devhub/-CPP-DSA) — topic-wise C++ DSA practice: arrays, strings, linked lists, stacks, queues, trees, graphs, DP, greedy, backtracking and more.
-- [DSA_Striver](https://github.com/RahulKumar-devhub/DSA_Striver) — C++ solutions following Striver's DSA sheet.
+- [-CPP-DSA](https://github.com/RahulKumar-devhub/-CPP-DSA) — topic-wise C++ DSA practice: arrays, strings, recursion, backtracking, searching & sorting, pointers, STL and basic maths.
+- [DSA_Striver](https://github.com/RahulKumar-devhub/DSA_Striver) — C++ solutions following Striver's DSA sheet (currently recursion, more topics in progress).
 - [hackerrank-solutions](https://github.com/RahulKumar-devhub/hackerrank-solutions) — HackerRank problem solutions in C++.
 
 ## 💻 Coding Profiles
