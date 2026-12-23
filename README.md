@@ -23,7 +23,7 @@ I'm an MCA student and aspiring Software Development Engineer focused on buildin
 ### [TripShare India](https://github.com/RahulKumar-devhub/tripshare-india)
 A full-stack web application to discover events across India, book tickets, find travel companions and split trip expenses with a group. Built with Node.js, Express and MongoDB (Mongoose), with JWT authentication, bcrypt password hashing, Multer file uploads, an admin dashboard and an expense-splitting module.
 
-### [Advance Banking System](https://github.com/RahulKumar-devhub/MCA-5A/blob/main/TechnicalTraining.cpp)
+### [Advance Banking System](https://github.com/RahulKumar-devhub/advance-banking-system)
 A console-based banking system in C++ built around OOP design — account management with PIN login, deposits and withdrawals, transaction history and mini-statements, rule-based fraud detection for suspicious transactions, and file-based data persistence.
 
 ### DSA Practice
@@ -42,7 +42,7 @@ A console-based banking system in C++ built around OOP design — account manage
 
 - **Email:** [rahulkumar73711818@gmail.com](mailto:rahulkumar73711818@gmail.com)
 - **LinkedIn:** [rahul-kumar-249b88216](https://www.linkedin.com/in/rahul-kumar-249b88216)
-- **Portfolio:** [rahul-kumar-devhub.vercel.app](https://rahul-kumar-devhub.vercel.app/)
+- **Portfolio:** [rahulkumar-devhub.github.io](https://rahulkumar-devhub.github.io/)
 - **GitHub:** [@RahulKumar-devhub](https://github.com/RahulKumar-devhub)
 
 ---
