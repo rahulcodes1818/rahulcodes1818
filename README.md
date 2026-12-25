@@ -20,11 +20,14 @@ I'm an MCA student and aspiring Software Development Engineer focused on buildin
 
 ## 🚀 Featured Projects
 
-### [TripShare India](https://github.com/RahulKumar-devhub/tripshare-india)
-A full-stack web application to discover events across India, book tickets, find travel companions and split trip expenses with a group. Built with Node.js, Express and MongoDB (Mongoose), with JWT authentication, bcrypt password hashing, Multer file uploads, an admin dashboard and an expense-splitting module.
+### [TripShare India](https://github.com/RahulKumar-devhub/tripshare-india) — [Live](https://rahulkumar-devhub.github.io/tripshare-india/)
+Full-stack travel platform for India: 123 destinations, travel-buddy matching, group trips, Explore and stays for any Indian city, AI trip planner, expense splitting, chat and admin dashboard. React, Node.js, Express, MongoDB, GSAP, Three.js.
 
-### [Advance Banking System](https://github.com/RahulKumar-devhub/advance-banking-system)
-A console-based banking system in C++ built around OOP design — account management with PIN login, deposits and withdrawals, transaction history and mini-statements, rule-based fraud detection for suspicious transactions, and file-based data persistence.
+### [Advance Banking System](https://github.com/RahulKumar-devhub/advance-banking-system) — [Live](https://rahulkumar-devhub.github.io/advance-banking-system/)
+C++ OOP banking system with interactive web demo: 12-digit account + PIN login, deposit, withdraw, transfer, statement, fraud alerts and admin panel.
+
+### [RoadSense](https://github.com/RahulKumar-devhub/roadsense) — [Live](https://rahulkumar-devhub.github.io/roadsense/)
+Road-surface detection with 3D car visualisation: smooth road, speed breaker and pothole prediction from phone sensor data.
 
 ### DSA Practice
 - [-CPP-DSA](https://github.com/RahulKumar-devhub/-CPP-DSA) — topic-wise C++ DSA practice: arrays, strings, recursion, backtracking, searching & sorting, pointers, STL and basic maths.
