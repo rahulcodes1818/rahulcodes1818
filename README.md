@@ -20,22 +20,22 @@ I'm an MCA student and aspiring Software Development Engineer focused on buildin
 
 ## 🚀 Featured Projects
 
-### [TripShare India](https://github.com/RahulKumar-devhub/tripshare-india) — [Live](https://rahulkumar-devhub.github.io/tripshare-india/)
+### [TripShare India](https://github.com/rahulcodes1818/tripshare-india) — [Live](https://rahulcodes1818.github.io/tripshare-india/)
 Full-stack travel platform for India: 123 destinations, travel-buddy matching, group trips, Explore and stays for any Indian city, AI trip planner, expense splitting, chat and admin dashboard. React, Node.js, Express, MongoDB, GSAP, Three.js.
 
-### [Advance Banking System](https://github.com/RahulKumar-devhub/advance-banking-system) — [Live](https://rahulkumar-devhub.github.io/advance-banking-system/)
+### [Advance Banking System](https://github.com/rahulcodes1818/advance-banking-system) — [Live](https://rahulcodes1818.github.io/advance-banking-system/)
 C++ OOP banking system with interactive web demo: 12-digit account + PIN login, deposit, withdraw, transfer, statement, fraud alerts and admin panel.
 
-### [RoadSense](https://github.com/RahulKumar-devhub/roadsense) — [Live](https://rahulkumar-devhub.github.io/roadsense/)
+### [RoadSense](https://github.com/rahulcodes1818/roadsense) — [Live](https://rahulcodes1818.github.io/roadsense/)
 Road-surface detection with 3D car visualisation: smooth road, speed breaker and pothole prediction from phone sensor data.
 
-### [CasePulse](https://github.com/RahulKumar-devhub/casepulse) — [Live](https://rahulkumar-devhub.github.io/casepulse/)
+### [CasePulse](https://github.com/rahulcodes1818/casepulse) — [Live](https://rahulcodes1818.github.io/casepulse/)
 India court case delay analytics on 5,436 verified NCRB records (2014-2024, 17 crime heads): Excel, SQL, Tableau, HTML/CSS/JavaScript dashboard, Node.js/Express/MongoDB backend code. Top 10 states by crime, state/year/case-type filters.
 
 ### DSA Practice
-- [-CPP-DSA](https://github.com/RahulKumar-devhub/-CPP-DSA) — topic-wise C++ DSA practice: arrays, strings, recursion, backtracking, searching & sorting, pointers, STL and basic maths.
-- [DSA_Striver](https://github.com/RahulKumar-devhub/DSA_Striver) — C++ solutions following Striver's DSA sheet (currently recursion, more topics in progress).
-- [hackerrank-solutions](https://github.com/RahulKumar-devhub/hackerrank-solutions) — HackerRank problem solutions in C++.
+- [-CPP-DSA](https://github.com/rahulcodes1818/-CPP-DSA) — topic-wise C++ DSA practice: arrays, strings, recursion, backtracking, searching & sorting, pointers, STL and basic maths.
+- [DSA_Striver](https://github.com/rahulcodes1818/DSA_Striver) — C++ solutions following Striver's DSA sheet (currently recursion, more topics in progress).
+- [hackerrank-solutions](https://github.com/rahulcodes1818/hackerrank-solutions) — HackerRank problem solutions in C++.
 
 ## 💻 Coding Profiles
 
@@ -48,8 +48,8 @@ India court case delay analytics on 5,436 verified NCRB records (2014-2024, 17 c
 
 - **Email:** [rahulcodes1818@gmail.com](mailto:rahulcodes1818@gmail.com)
 - **LinkedIn:** [rahul-kumar-249b88216](https://www.linkedin.com/in/rahul-kumar-249b88216)
-- **Portfolio:** [rahulkumar-devhub.github.io](https://rahulkumar-devhub.github.io/)
-- **GitHub:** [@RahulKumar-devhub](https://github.com/RahulKumar-devhub)
+- **Portfolio:** [rahulcodes1818.github.io](https://rahulcodes1818.github.io/)
+- **GitHub:** [@rahulcodes1818](https://github.com/rahulcodes1818)
 
 ---
 
