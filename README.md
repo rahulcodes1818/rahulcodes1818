@@ -29,6 +29,9 @@ C++ OOP banking system with interactive web demo: 12-digit account + PIN login, 
 ### [RoadSense](https://github.com/RahulKumar-devhub/roadsense) — [Live](https://rahulkumar-devhub.github.io/roadsense/)
 Road-surface detection with 3D car visualisation: smooth road, speed breaker and pothole prediction from phone sensor data.
 
+### [CasePulse](https://github.com/RahulKumar-devhub/casepulse) — [Live](https://rahulkumar-devhub.github.io/casepulse/)
+India court case delay analytics on 5,436 verified NCRB records (2014-2024, 17 crime heads): Excel, SQL, Tableau, HTML/CSS/JavaScript dashboard, Node.js/Express/MongoDB backend code. Top 10 states by crime, state/year/case-type filters.
+
 ### DSA Practice
 - [-CPP-DSA](https://github.com/RahulKumar-devhub/-CPP-DSA) — topic-wise C++ DSA practice: arrays, strings, recursion, backtracking, searching & sorting, pointers, STL and basic maths.
 - [DSA_Striver](https://github.com/RahulKumar-devhub/DSA_Striver) — C++ solutions following Striver's DSA sheet (currently recursion, more topics in progress).
@@ -43,7 +46,7 @@ Road-surface detection with 3D car visualisation: smooth road, speed breaker and
 
 ## 📫 Contact
 
-- **Email:** [rahulkumar73711818@gmail.com](mailto:rahulkumar73711818@gmail.com)
+- **Email:** [rahulcodes1818@gmail.com](mailto:rahulcodes1818@gmail.com)
 - **LinkedIn:** [rahul-kumar-249b88216](https://www.linkedin.com/in/rahul-kumar-249b88216)
 - **Portfolio:** [rahulkumar-devhub.github.io](https://rahulkumar-devhub.github.io/)
 - **GitHub:** [@RahulKumar-devhub](https://github.com/RahulKumar-devhub)
