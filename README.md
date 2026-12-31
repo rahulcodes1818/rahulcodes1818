@@ -20,16 +20,16 @@ I'm an MCA student and aspiring Software Development Engineer focused on buildin
 
 ## 🚀 Featured Projects
 
-### [TripShare India](https://github.com/rahulcodes1818/tripshare-india) — [Live](https://rahulcodes1818.github.io/tripshare-india/)
+### [TripShare India](https://github.com/rahulcodes1818/TripShare-India) — [Live](https://rahulcodes1818.github.io/TripShare-India/)
 Full-stack travel platform for India: 123 destinations, travel-buddy matching, group trips, Explore and stays for any Indian city, AI trip planner, expense splitting, chat and admin dashboard. React, Node.js, Express, MongoDB, GSAP, Three.js.
 
-### [Advance Banking System](https://github.com/rahulcodes1818/advance-banking-system) — [Live](https://rahulcodes1818.github.io/advance-banking-system/)
+### [Advance Banking System](https://github.com/rahulcodes1818/Advance-Banking-System) — [Live](https://rahulcodes1818.github.io/Advance-Banking-System/)
 C++ OOP banking system with interactive web demo: 12-digit account + PIN login, deposit, withdraw, transfer, statement, fraud alerts and admin panel.
 
-### [RoadSense](https://github.com/rahulcodes1818/roadsense) — [Live](https://rahulcodes1818.github.io/roadsense/)
+### [RoadSense](https://github.com/rahulcodes1818/RoadSense) — [Live](https://rahulcodes1818.github.io/RoadSense/)
 Road-surface detection with 3D car visualisation: smooth road, speed breaker and pothole prediction from phone sensor data.
 
-### [CasePulse](https://github.com/rahulcodes1818/casepulse) — [Live](https://rahulcodes1818.github.io/casepulse/)
+### [CasePulse](https://github.com/rahulcodes1818/CasePulse) — [Live](https://rahulcodes1818.github.io/CasePulse/)
 India court case delay analytics on 5,436 verified NCRB records (2014-2024, 17 crime heads): Excel, SQL, Tableau, HTML/CSS/JavaScript dashboard, Node.js/Express/MongoDB backend code. Top 10 states by crime, state/year/case-type filters.
 
 ### DSA Practice
